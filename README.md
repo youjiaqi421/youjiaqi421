@@ -31,7 +31,7 @@
 
 #### [🌟 twinkle-agent-theme](https://github.com/youjiaqi421/twinkle-agent-theme)
 
-> 一套可爱的 **全平台 AI Agent 主题包（v3.1）**，内置 **15 套（30 个深/浅模式）100% 原创水彩手绘星星人主题**（含经典星星人、小宝请发财、一代～七代、小蜜蜂、小恶魔、种下心愿、The Moment、星星农场、星星邮局 + 一键自定义横幅文字），全面适配 **Antigravity · Codex（App & CLI）· Claude Code 终端 · VS Code / IDE · ZCode · DeepSeek Harness（DSH）**。
+> 一套可爱的 **全平台 AI Agent 主题包（v3.2）**，内置 **15 套（30 个深/浅模式）100% 原创水彩手绘星星人主题**（含经典星星人、小宝请发财、一代～七代、小蜜蜂、小恶魔、种下心愿、The Moment、星星农场、星星邮局 + 一键自定义横幅文字），全面适配 **Antigravity · WorkBuddy · Codex（App & CLI）· Claude Code 终端 · VS Code / IDE · ZCode · DeepSeek Harness（DSH）**。
 
 <table>
   <tr>
