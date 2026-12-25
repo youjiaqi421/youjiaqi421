@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/youjiaqi421@main/assets/header.svg" alt="dayu2430284055 · Twinkle Star" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/youjiaqi421@main/assets/header.svg" alt="由佳奇“ · Twinkle Star" width="100%" />
 </p>
 
 <p align="center">
