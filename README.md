@@ -30,7 +30,7 @@
 
 #### [🌟 antigravity-twinkle-star-theme](https://github.com/youjiaqi421/antigravity-twinkle-star-theme)
 
-> 一套可爱的 **Antigravity** 原生 UI 主题包，包含 **星星人 · Twinkle Star** 与 **公主请发财 · Princess Rich** 两款主题（均支持浅色 & 深色双模式 + 插画壁纸），零侵入、免编译、开箱即用。
+> 一套可爱的 **全平台 AI Agent 主题包**，包含 **星星人 · Twinkle Star** 与 **公主请发财 · Princess Rich** 两款主题（均支持浅色 & 深色双模式 + 插画壁纸），现已全面适配 **Antigravity · Codex（App & CLI）· Claude Code 终端（iTerm2 / Ghostty / Warp）· VS Code / IDE · ZCode**。
 
 <table>
   <tr>
