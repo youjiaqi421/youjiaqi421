@@ -6,8 +6,8 @@
   <a href="mailto:2430284055@qq.com">
     <img src="https://img.shields.io/badge/Email-2430284055%40qq.com-C83546?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/youjiaqi421/antigravity-twinkle-star-theme">
-    <img src="https://img.shields.io/badge/Antigravity_Theme-Twinkle_Star-F5B951?style=flat-square&logo=sparkles&logoColor=3F261D" alt="Twinkle Star Theme" />
+  <a href="https://github.com/youjiaqi421/twinkle-agent-theme">
+    <img src="https://img.shields.io/badge/Agent_Theme-Twinkle_Star-F5B951?style=flat-square&logo=sparkles&logoColor=3F261D" alt="Twinkle Agent Theme" />
   </a>
   <img src="https://img.shields.io/badge/Focus-AI_Authenticity_%26_Agent_Security-8A469E?style=flat-square" alt="AI Authenticity & Agent Security" />
 </p>
@@ -28,19 +28,19 @@
 
 ### ✨ Featured Project
 
-#### [🌟 antigravity-twinkle-star-theme](https://github.com/youjiaqi421/antigravity-twinkle-star-theme)
+#### [🌟 twinkle-agent-theme](https://github.com/youjiaqi421/twinkle-agent-theme)
 
 > 一套可爱的 **全平台 AI Agent 主题包**，包含 **星星人 · Twinkle Star** 与 **小宝请发财 · Xiaobao Rich** 两款主题（均支持浅色 & 深色双模式 + 插画壁纸 + 一键自定义横幅文字），现已全面适配 **Antigravity · Codex（App & CLI）· Claude Code 终端（iTerm2 / Ghostty / Warp）· VS Code / IDE · ZCode**。
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/antigravity-twinkle-star-theme@main/assets/star-man.jpg" alt="星星人 · Twinkle Star" width="100%" />
+      <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/twinkle-agent-theme@main/assets/star-man.jpg" alt="星星人 · Twinkle Star" width="100%" />
       <br />
       <sub><b>⭐ 星星人 · Twinkle Star</b>（奶油浅色 / 星空可可深色）</sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/antigravity-twinkle-star-theme@8450459/assets/princess-rich.jpg" alt="小宝请发财 · Xiaobao Rich" width="100%" />
+      <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/twinkle-agent-theme@8450459/assets/princess-rich.jpg" alt="小宝请发财 · Xiaobao Rich" width="100%" />
       <br />
       <sub><b>👑 小宝请发财 · Xiaobao Rich</b>（樱花粉浅色 / 薰衣草深色 · 支持自定义文字）</sub>
     </td>
@@ -51,12 +51,12 @@
 
 - **方式一：终端一行命令一键安装（推荐 · 自动配置 Antigravity + Codex CLI + macOS 终端壁纸）**
   ```bash
-  curl -fsSL https://raw.githubusercontent.com/youjiaqi421/antigravity-twinkle-star-theme/main/install.sh | bash -s -- --terminal xiaobao-light
+  curl -fsSL https://raw.githubusercontent.com/youjiaqi421/twinkle-agent-theme/main/install.sh | bash -s -- --terminal xiaobao-light
   ```
 - **方式二：直接让 Antigravity Agent 帮你安装**
   在 Antigravity 对话框直接发送：
   ```text
-  帮我安装这个 Antigravity 主题插件：https://github.com/youjiaqi421/antigravity-twinkle-star-theme
+  帮我安装这个 Antigravity 主题插件：https://github.com/youjiaqi421/twinkle-agent-theme
   ```
 - **切换主题**：安装完成后，在 Antigravity 进入 **Settings → Appearance → Preset** 选择 `星星人 · Twinkle Star` 或 `小宝请发财 · Xiaobao Rich` 即可生效。
 
