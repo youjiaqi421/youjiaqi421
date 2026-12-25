@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="dayu2430284055 · Twinkle Star" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/youjiaqi421@main/assets/header.svg" alt="dayu2430284055 · Twinkle Star" width="100%" />
 </p>
 
 <p align="center">
@@ -8,6 +8,9 @@
   </a>
   <a href="https://github.com/youjiaqi421/antigravity-twinkle-star-theme">
     <img src="https://img.shields.io/badge/Antigravity_Theme-Twinkle_Star-F5B951?style=flat-square&logo=sparkles&logoColor=3F261D" alt="Twinkle Star Theme" />
+  </a>
+  <a href="https://github.com/youjiaqi421">
+    <img src="https://img.shields.io/badge/Vibe_Coding-Twinkle_Star-F59AB0?style=flat-square" alt="Vibe Coding" />
   </a>
 </p>
 
@@ -27,6 +30,21 @@
 
 > 一套可爱的 **Antigravity** 原生 UI 主题包，包含 **星星人 · Twinkle Star** 与 **公主请发财 · Princess Rich** 两款主题（均支持浅色 & 深色双模式 + 插画壁纸），零侵入、免编译、开箱即用。
 
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/antigravity-twinkle-star-theme@main/assets/star-man.jpg" alt="星星人 · Twinkle Star" width="100%" />
+      <br />
+      <sub><b>⭐ 星星人 · Twinkle Star</b>（奶油浅色 / 星空可可深色）</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/antigravity-twinkle-star-theme@main/assets/princess-rich.jpg" alt="公主请发财 · Princess Rich" width="100%" />
+      <br />
+      <sub><b>👑 公主请发财 · Princess Rich</b>（樱花粉浅色 / 薰衣草深色）</sub>
+    </td>
+  </tr>
+</table>
+
 ```bash
 git clone https://github.com/youjiaqi421/antigravity-twinkle-star-theme.git ~/.gemini/config/plugins/twinkle-star-theme
 ```
@@ -42,13 +60,4 @@ git clone https://github.com/youjiaqi421/antigravity-twinkle-star-theme.git ~/.g
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=youjiaqi421&show_icons=true&theme=rose_pine&hide_border=true&bg_color=FFF5EE&title_color=C83546&text_color=3F261D&icon_color=E59824" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=youjiaqi421&layout=compact&theme=rose_pine&hide_border=true&bg_color=FFF5EE&title_color=C83546&text_color=3F261D" height="165" alt="Top Languages" />
 </p>
