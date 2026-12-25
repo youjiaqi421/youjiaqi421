@@ -30,7 +30,7 @@
 
 #### [🌟 twinkle-agent-theme](https://github.com/youjiaqi421/twinkle-agent-theme)
 
-> 一套可爱的 **全平台 AI Agent 主题包**，包含 **星星人 · Twinkle Star** 与 **小宝请发财 · Xiaobao Rich** 两款主题（均支持浅色 & 深色双模式 + 插画壁纸 + 一键自定义横幅文字），现已全面适配 **Antigravity · Codex（App & CLI）· Claude Code 终端（iTerm2 / Ghostty / Warp）· VS Code / IDE · ZCode**。
+> 一套可爱的 **全平台 AI Agent 主题包（v2.0）**，包含 **星星人 · Twinkle Star**、**小宝请发财 · Xiaobao Rich** 与 **30 款五大系列动态星星人盲盒壁纸**（支持浅/深双模式 + 一键自定义横幅文字 + 本地相册自动取色生成主题），现已全面适配 **Antigravity · Codex（App & CLI）· Claude Code 终端 · VS Code / IDE · ZCode**。
 
 <table>
   <tr>
