@@ -30,7 +30,7 @@
 
 #### [🌟 antigravity-twinkle-star-theme](https://github.com/youjiaqi421/antigravity-twinkle-star-theme)
 
-> 一套可爱的 **全平台 AI Agent 主题包**，包含 **星星人 · Twinkle Star** 与 **公主请发财 · Princess Rich** 两款主题（均支持浅色 & 深色双模式 + 插画壁纸），现已全面适配 **Antigravity · Codex（App & CLI）· Claude Code 终端（iTerm2 / Ghostty / Warp）· VS Code / IDE · ZCode**。
+> 一套可爱的 **全平台 AI Agent 主题包**，包含 **星星人 · Twinkle Star** 与 **小宝请发财 · Xiaobao Rich** 两款主题（均支持浅色 & 深色双模式 + 插画壁纸 + 一键自定义横幅文字），现已全面适配 **Antigravity · Codex（App & CLI）· Claude Code 终端（iTerm2 / Ghostty / Warp）· VS Code / IDE · ZCode**。
 
 <table>
   <tr>
@@ -40,9 +40,9 @@
       <sub><b>⭐ 星星人 · Twinkle Star</b>（奶油浅色 / 星空可可深色）</sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/antigravity-twinkle-star-theme@main/assets/princess-rich.jpg" alt="公主请发财 · Princess Rich" width="100%" />
+      <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/antigravity-twinkle-star-theme@8450459/assets/princess-rich.jpg" alt="小宝请发财 · Xiaobao Rich" width="100%" />
       <br />
-      <sub><b>👑 公主请发财 · Princess Rich</b>（樱花粉浅色 / 薰衣草深色）</sub>
+      <sub><b>👑 小宝请发财 · Xiaobao Rich</b>（樱花粉浅色 / 薰衣草深色 · 支持自定义文字）</sub>
     </td>
   </tr>
 </table>
@@ -58,7 +58,7 @@
   ```bash
   git clone https://github.com/youjiaqi421/antigravity-twinkle-star-theme.git ~/.gemini/config/plugins/twinkle-star-theme
   ```
-- **切换主题**：安装完成后，在 Antigravity 进入 **Settings → Appearance → Preset** 选择 `星星人 · Twinkle Star` 或 `公主请发财 · Princess Rich` 即可生效。
+- **切换主题**：安装完成后，在 Antigravity 进入 **Settings → Appearance → Preset** 选择 `星星人 · Twinkle Star` 或 `小宝请发财 · Xiaobao Rich` 即可生效。
 
 ---
 
