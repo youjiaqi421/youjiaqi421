@@ -47,16 +47,16 @@
   </tr>
 </table>
 
-#### 🤖 在 Antigravity Agent 中如何使用？
+#### 🤖 一键安装与在 Agent 中使用
 
-- **方式一：直接让 Agent 帮你安装（推荐）**
-  在 Antigravity 对话框直接发送下面这句话，Agent 会自动拉取并安装到插件目录：
+- **方式一：终端一行命令一键安装（推荐 · 自动配置 Antigravity + Codex CLI + macOS 终端壁纸）**
+  ```bash
+  curl -fsSL https://raw.githubusercontent.com/youjiaqi421/antigravity-twinkle-star-theme/main/install.sh | bash -s -- --terminal xiaobao-light
+  ```
+- **方式二：直接让 Antigravity Agent 帮你安装**
+  在 Antigravity 对话框直接发送：
   ```text
   帮我安装这个 Antigravity 主题插件：https://github.com/youjiaqi421/antigravity-twinkle-star-theme
-  ```
-- **方式二：终端手动安装**
-  ```bash
-  git clone https://github.com/youjiaqi421/antigravity-twinkle-star-theme.git ~/.gemini/config/plugins/twinkle-star-theme
   ```
 - **切换主题**：安装完成后，在 Antigravity 进入 **Settings → Appearance → Preset** 选择 `星星人 · Twinkle Star` 或 `小宝请发财 · Xiaobao Rich` 即可生效。
 
