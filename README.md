@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/youjiaqi421@main/assets/header.svg" alt="由佳奇“ · Twinkle Star" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/youjiaqi421@main/assets/banner.svg" alt="由佳奇 · Twinkle Star" width="100%" />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ### 👋 About Me
 
-一名专注 **AI 安全、内容鉴真与全栈工程** 的开发者，相信严谨的安全边界与可爱的产品体验可以兼得 ✨
+你好，我是 **由佳奇**，一名专注 **AI 安全、内容鉴真与全栈工程** 的开发者，相信严谨的安全边界与可爱的产品体验可以兼得 ✨
 
 - 🔍 **AI 鉴真与内容可信**：长期关注 AIGC / 多模态内容鉴真、数字水印与来源溯源、伪造识别与可信校验体系
 - 🛡️ **Agent 安全（AI Agent Security）**：聚焦 Agent 工具调用权限边界、Prompt Injection / 越权防御、沙箱隔离与行为审计
