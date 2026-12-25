@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/youjiaqi421@main/assets/banner.svg" alt="由佳奇 · Twinkle Star" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/youjiaqi421@main/assets/banner-pm.svg" alt="由佳奇 · Product Manager × Full-Stack Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -16,13 +16,14 @@
 
 ### 👋 About Me
 
-你好，我是 **由佳奇**，一名专注 **AI 安全、内容鉴真与全栈工程** 的开发者，相信严谨的安全边界与可爱的产品体验可以兼得 ✨
+你好，我是 **由佳奇** — **产品经理 × 全栈工程师** ✨  
+相信好产品既要守住安全底线，也要有让人开心的小细节。
 
-- 🔍 **AI 鉴真与内容可信**：长期关注 AIGC / 多模态内容鉴真、数字水印与来源溯源、伪造识别与可信校验体系
-- 🛡️ **Agent 安全（AI Agent Security）**：聚焦 Agent 工具调用权限边界、Prompt Injection / 越权防御、沙箱隔离与行为审计
-- 🚀 **全栈与 AI 基础设施**：深耕 TypeScript / React / Go，折腾大模型 API 网关、MCP / Plugin 插件生态与工程化落地
-- 🎨 **Vibe Coding 日常**：业余给 **Antigravity** 做可爱的原生主题皮肤，让写代码和做安全研究都赏心悦目
-- 📫 **联系与交流**：[2430284055@qq.com](mailto:2430284055@qq.com)（欢迎探讨 AI 鉴真、Agent 安全与开源合作）
+- 🔍 **大模型鉴真**：主导大模型 API 黑盒鉴真与真实性检测产品设计及落地
+- 🛡️ **Agent 安全**：探索 AI Agent 安全评估、权限边界与防护体系
+- 🚀 **全栈落地**：主力 Go / TypeScript / React，从产品原型到多模型网关端到端实现
+- 🎨 **Vibe Coding**：业余开源全平台星星人主题 [`twinkle-agent-theme`](https://github.com/youjiaqi421/twinkle-agent-theme)
+- 📫 **交流合作**：[2430284055@qq.com](mailto:2430284055@qq.com)
 
 ---
 

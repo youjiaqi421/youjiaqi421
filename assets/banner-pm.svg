@@ -15,12 +15,10 @@
     </radialGradient>
   </defs>
 
-  <!-- Rounded card frame -->
   <rect x="4" y="4" width="892" height="212" rx="24" fill="url(#bg)" stroke="#E6B3BD" stroke-width="2"/>
   <rect x="4" y="4" width="892" height="212" rx="24" fill="url(#glow1)"/>
   <rect x="4" y="4" width="892" height="212" rx="24" fill="url(#glow2)"/>
 
-  <!-- Decorative little sparkles -->
   <path d="M88 46 L91 36 L94 46 L104 49 L94 52 L91 62 L88 52 L78 49 Z" fill="#FFD466" stroke="#4A2B20" stroke-width="1.6" stroke-linejoin="round"/>
   <path d="M168 172 L170 165 L172 172 L179 174 L172 176 L170 183 L168 176 L161 174 Z" fill="#F59AB0" stroke="#4A2B20" stroke-width="1.4" stroke-linejoin="round"/>
   <path d="M726 42 L728.5 34 L731 42 L739 44.5 L731 47 L728.5 55 L726 47 L718 44.5 Z" fill="#9CC9E8" stroke="#4A2B20" stroke-width="1.5" stroke-linejoin="round"/>
@@ -28,7 +26,6 @@
   <circle cx="144" cy="64" r="4" fill="#F59AB0" opacity="0.65"/>
   <circle cx="766" cy="176" r="4.5" fill="#C8A2DF" opacity="0.65"/>
 
-  <!-- Cute Twinkle Star mascot on the left -->
   <g transform="translate(86, 56)">
     <circle cx="52" cy="56" r="40" fill="#F9B8C6" opacity="0.4"/>
     <path d="M52 12 C55.5 12 60.5 30 64.5 34 C68.5 37.5 87 38.5 89 42.5 C90.5 46.5 76.5 57.5 75 62.5 C73.5 67.5 78.5 85 74 88 C69.5 91 56 81 52 81 C48 81 34.5 91 30 88 C25.5 85 30.5 67.5 29 62.5 C27.5 57.5 13.5 46.5 15 42.5 C17 38.5 35.5 37.5 39.5 34 C43.5 30 48.5 12 52 12 Z"
@@ -44,23 +41,21 @@
     <circle cx="52" cy="14" r="4.5" fill="#D93848" stroke="#4A2B20" stroke-width="2.4"/>
   </g>
 
-  <!-- Main greeting text -->
   <text x="236" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="38" font-weight="800" fill="#3F261D">
     Hi, I'm 由佳奇 ✨
   </text>
-  <text x="238" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="18" font-weight="500" fill="#7D5248">
-    AI Agent Security · Content Authenticity · Full-Stack Builder
+  <text x="238" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="17" font-weight="500" fill="#7D5248">
+    Product Manager × Full-Stack Engineer · AI Authenticity &amp; Agent Security
   </text>
 
-  <!-- Cute pill tags -->
   <g transform="translate(238, 155)">
-    <rect x="0" y="0" width="138" height="28" rx="14" fill="#C83546"/>
-    <text x="69" y="19" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#FFFBF5">🛡️ Agent Security</text>
+    <rect x="0" y="0" width="150" height="28" rx="14" fill="#C83546"/>
+    <text x="75" y="19" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#FFFBF5">💡 PM × Full-Stack</text>
 
-    <rect x="148" y="0" width="134" height="28" rx="14" fill="#FFF8FA" stroke="#DDA4BA" stroke-width="1.5"/>
-    <text x="215" y="19" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#8A469E">🔍 AI 鉴真 / 溯源</text>
+    <rect x="160" y="0" width="136" height="28" rx="14" fill="#FFF8FA" stroke="#DDA4BA" stroke-width="1.5"/>
+    <text x="228" y="19" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#8A469E">🔍 大模型鉴真</text>
 
-    <rect x="292" y="0" width="124" height="28" rx="14" fill="#FFF8FA" stroke="#D9C398" stroke-width="1.5"/>
-    <text x="354" y="19" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#9E5B08">✨ Twinkle Star</text>
+    <rect x="306" y="0" width="138" height="28" rx="14" fill="#FFF8FA" stroke="#D9C398" stroke-width="1.5"/>
+    <text x="375" y="19" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#9E5B08">🛡️ Agent Security</text>
   </g>
 </svg>
