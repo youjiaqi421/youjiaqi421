@@ -9,18 +9,20 @@
   <a href="https://github.com/youjiaqi421/antigravity-twinkle-star-theme">
     <img src="https://img.shields.io/badge/Antigravity_Theme-Twinkle_Star-F5B951?style=flat-square&logo=sparkles&logoColor=3F261D" alt="Twinkle Star Theme" />
   </a>
-  <a href="https://github.com/youjiaqi421">
-    <img src="https://img.shields.io/badge/Vibe_Coding-Twinkle_Star-F59AB0?style=flat-square" alt="Vibe Coding" />
-  </a>
+  <img src="https://img.shields.io/badge/Focus-AI_Authenticity_%26_Agent_Security-8A469E?style=flat-square" alt="AI Authenticity & Agent Security" />
 </p>
 
 ---
 
 ### 👋 About Me
 
-- 🌱 热爱全栈开发、AI Agent 工具链与精致可爱的交互体验
-- 🎨 正在打磨 **Antigravity** 原生主题插件，把 Vibe Coding 变成赏心悦目的日常
-- 📫 联系我：[2430284055@qq.com](mailto:2430284055@qq.com)
+一名专注 **AI 安全、内容鉴真与全栈工程** 的开发者，相信严谨的安全边界与可爱的产品体验可以兼得 ✨
+
+- 🔍 **AI 鉴真与内容可信**：长期关注 AIGC / 多模态内容鉴真、数字水印与来源溯源、伪造识别与可信校验体系
+- 🛡️ **Agent 安全（AI Agent Security）**：聚焦 Agent 工具调用权限边界、Prompt Injection / 越权防御、沙箱隔离与行为审计
+- 🚀 **全栈与 AI 基础设施**：深耕 TypeScript / React / Go，折腾大模型 API 网关、MCP / Plugin 插件生态与工程化落地
+- 🎨 **Vibe Coding 日常**：业余给 **Antigravity** 做可爱的原生主题皮肤，让写代码和做安全研究都赏心悦目
+- 📫 **联系与交流**：[2430284055@qq.com](mailto:2430284055@qq.com)（欢迎探讨 AI 鉴真、Agent 安全与开源合作）
 
 ---
 
@@ -45,15 +47,26 @@
   </tr>
 </table>
 
-```bash
-git clone https://github.com/youjiaqi421/antigravity-twinkle-star-theme.git ~/.gemini/config/plugins/twinkle-star-theme
-```
+#### 🤖 在 Antigravity Agent 中如何使用？
+
+- **方式一：直接让 Agent 帮你安装（推荐）**
+  在 Antigravity 对话框直接发送下面这句话，Agent 会自动拉取并安装到插件目录：
+  ```text
+  帮我安装这个 Antigravity 主题插件：https://github.com/youjiaqi421/antigravity-twinkle-star-theme
+  ```
+- **方式二：终端手动安装**
+  ```bash
+  git clone https://github.com/youjiaqi421/antigravity-twinkle-star-theme.git ~/.gemini/config/plugins/twinkle-star-theme
+  ```
+- **切换主题**：安装完成后，在 Antigravity 进入 **Settings → Appearance → Preset** 选择 `星星人 · Twinkle Star` 或 `公主请发财 · Princess Rich` 即可生效。
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Tech Stack & Interests
 
 <p>
+  <img src="https://img.shields.io/badge/AI_Authenticity-8A469E?style=flat-square" alt="AI Authenticity" />
+  <img src="https://img.shields.io/badge/Agent_Security-C83546?style=flat-square" alt="Agent Security" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />

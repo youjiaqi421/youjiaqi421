@@ -45,22 +45,22 @@
   </g>
 
   <!-- Main greeting text -->
-  <text x="236" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="38" font-weight="800" fill="#3F261D">
+  <text x="236" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="38" font-weight="800" fill="#3F261D">
     Hi, I'm dayu2430284055 ✨
   </text>
-  <text x="238" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="18" font-weight="500" fill="#7D5248">
-    Full-Stack Developer · AI Tooling · Vibe Coding with Twinkle Star
+  <text x="238" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="18" font-weight="500" fill="#7D5248">
+    AI Agent Security · Content Authenticity · Full-Stack Builder
   </text>
 
   <!-- Cute pill tags -->
-  <g transform="translate(238, 156)">
-    <rect x="0" y="0" width="118" height="28" rx="14" fill="#C83546"/>
-    <text x="59" y="19" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#FFFBF5">✨ Twinkle Star</text>
+  <g transform="translate(238, 155)">
+    <rect x="0" y="0" width="138" height="28" rx="14" fill="#C83546"/>
+    <text x="69" y="19" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#FFFBF5">🛡️ Agent Security</text>
 
-    <rect x="130" y="0" width="114" height="28" rx="14" fill="#FFF8FA" stroke="#DDA4BA" stroke-width="1.5"/>
-    <text x="187" y="19" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#8A469E">🤖 AI &amp; Agents</text>
+    <rect x="148" y="0" width="134" height="28" rx="14" fill="#FFF8FA" stroke="#DDA4BA" stroke-width="1.5"/>
+    <text x="215" y="19" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#8A469E">🔍 AI 鉴真 / 溯源</text>
 
-    <rect x="256" y="0" width="128" height="28" rx="14" fill="#FFF8FA" stroke="#D9C398" stroke-width="1.5"/>
-    <text x="320" y="19" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#9E5B08">🎨 UI / Themes</text>
+    <rect x="292" y="0" width="124" height="28" rx="14" fill="#FFF8FA" stroke="#D9C398" stroke-width="1.5"/>
+    <text x="354" y="19" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#9E5B08">✨ Twinkle Star</text>
   </g>
 </svg>
