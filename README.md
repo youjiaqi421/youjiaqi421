@@ -31,7 +31,7 @@
 
 #### [🌟 twinkle-agent-theme](https://github.com/youjiaqi421/twinkle-agent-theme)
 
-> 一套可爱的 **全平台 AI Agent 主题包（v3.0）**，内置 **15 套（30 个深/浅模式）100% 原创水彩手绘星星人主题**（含经典星星人、小宝请发财、一代～七代、小蜜蜂、小恶魔、种下心愿、The Moment、星星农场、星星邮局 + 一键自定义横幅文字），全面适配 **Antigravity · Codex（App & CLI）· Claude Code 终端 · VS Code / IDE · ZCode**。
+> 一套可爱的 **全平台 AI Agent 主题包（v3.1）**，内置 **15 套（30 个深/浅模式）100% 原创水彩手绘星星人主题**（含经典星星人、小宝请发财、一代～七代、小蜜蜂、小恶魔、种下心愿、The Moment、星星农场、星星邮局 + 一键自定义横幅文字），全面适配 **Antigravity · Codex（App & CLI）· Claude Code 终端 · VS Code / IDE · ZCode · DeepSeek Harness（DSH）**。
 
 <table>
   <tr>
@@ -41,7 +41,7 @@
       <sub><b>⭐ 星星人 · Twinkle Star</b>（奶油浅色 / 星空可可深色）</sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/twinkle-agent-theme@8450459/assets/princess-rich.jpg" alt="小宝请发财 · Xiaobao Rich" width="100%" />
+      <img src="https://cdn.jsdelivr.net/gh/youjiaqi421/twinkle-agent-theme@main/assets/princess-rich.jpg" alt="小宝请发财 · Xiaobao Rich" width="100%" />
       <br />
       <sub><b>👑 小宝请发财 · Xiaobao Rich</b>（樱花粉浅色 / 薰衣草深色 · 支持自定义文字）</sub>
     </td>
