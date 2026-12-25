@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5EA"/>
+      <stop offset="52%" stop-color="#FDE4EB"/>
+      <stop offset="100%" stop-color="#FFF1E6"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="22%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#F7A8BE" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F7A8BE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="82%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#FFD875" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFD875" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded card frame -->
+  <rect x="4" y="4" width="892" height="212" rx="24" fill="url(#bg)" stroke="#E6B3BD" stroke-width="2"/>
+  <rect x="4" y="4" width="892" height="212" rx="24" fill="url(#glow1)"/>
+  <rect x="4" y="4" width="892" height="212" rx="24" fill="url(#glow2)"/>
+
+  <!-- Decorative little sparkles -->
+  <path d="M88 46 L91 36 L94 46 L104 49 L94 52 L91 62 L88 52 L78 49 Z" fill="#FFD466" stroke="#4A2B20" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M168 172 L170 165 L172 172 L179 174 L172 176 L170 183 L168 176 L161 174 Z" fill="#F59AB0" stroke="#4A2B20" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M726 42 L728.5 34 L731 42 L739 44.5 L731 47 L728.5 55 L726 47 L718 44.5 Z" fill="#9CC9E8" stroke="#4A2B20" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M824 166 L826.5 158 L829 166 L837 168.5 L829 171 L826.5 179 L824 171 L816 168.5 Z" fill="#B8D69B" stroke="#4A2B20" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="144" cy="64" r="4" fill="#F59AB0" opacity="0.65"/>
+  <circle cx="766" cy="176" r="4.5" fill="#C8A2DF" opacity="0.65"/>
+
+  <!-- Cute Twinkle Star mascot on the left -->
+  <g transform="translate(86, 56)">
+    <circle cx="52" cy="56" r="40" fill="#F9B8C6" opacity="0.4"/>
+    <path d="M52 12 C55.5 12 60.5 30 64.5 34 C68.5 37.5 87 38.5 89 42.5 C90.5 46.5 76.5 57.5 75 62.5 C73.5 67.5 78.5 85 74 88 C69.5 91 56 81 52 81 C48 81 34.5 91 30 88 C25.5 85 30.5 67.5 29 62.5 C27.5 57.5 13.5 46.5 15 42.5 C17 38.5 35.5 37.5 39.5 34 C43.5 30 48.5 12 52 12 Z"
+          fill="#FFD466" stroke="#4A2B20" stroke-width="3.8" stroke-linejoin="round"/>
+    <ellipse cx="52" cy="53" rx="18" ry="16" fill="#FFE8A3" opacity="0.65"/>
+    <ellipse cx="38" cy="58" rx="5.5" ry="3.8" fill="#F27970" opacity="0.72"/>
+    <ellipse cx="66" cy="58" rx="5.5" ry="3.8" fill="#F27970" opacity="0.72"/>
+    <ellipse cx="43" cy="50" rx="3.4" ry="4.5" fill="#4A2B20"/>
+    <ellipse cx="61" cy="50" rx="3.4" ry="4.5" fill="#4A2B20"/>
+    <circle cx="44.2" cy="48.5" r="1.4" fill="#FFFDF8"/>
+    <circle cx="62.2" cy="48.5" r="1.4" fill="#FFFDF8"/>
+    <path d="M48 57.5 Q52 61.5 56 57.5" fill="none" stroke="#4A2B20" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="52" cy="14" r="4.5" fill="#D93848" stroke="#4A2B20" stroke-width="2.4"/>
+  </g>
+
+  <!-- Main greeting text -->
+  <text x="236" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="38" font-weight="800" fill="#3F261D">
+    Hi, I'm dayu2430284055 ✨
+  </text>
+  <text x="238" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="18" font-weight="500" fill="#7D5248">
+    Full-Stack Developer · AI Tooling · Vibe Coding with Twinkle Star
+  </text>
+
+  <!-- Cute pill tags -->
+  <g transform="translate(238, 156)">
+    <rect x="0" y="0" width="118" height="28" rx="14" fill="#C83546"/>
+    <text x="59" y="19" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#FFFBF5">✨ Twinkle Star</text>
+
+    <rect x="130" y="0" width="114" height="28" rx="14" fill="#FFF8FA" stroke="#DDA4BA" stroke-width="1.5"/>
+    <text x="187" y="19" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#8A469E">🤖 AI &amp; Agents</text>
+
+    <rect x="256" y="0" width="128" height="28" rx="14" fill="#FFF8FA" stroke="#D9C398" stroke-width="1.5"/>
+    <text x="320" y="19" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#9E5B08">🎨 UI / Themes</text>
+  </g>
+</svg>
